@@ -1,16 +1,32 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy Samuel Ramirez
 
-<!--
-**EvoDevco/EvoDevco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Grado Superior en Desarrollo de Aplicaciones Web (DAW)** y **Técnico de Grado Medio en Sistemas Microinformáticos y Redes (SMR)**. 
 
-Here are some ideas to get you started:
+Me apasiona el mundo de la informatica entrado en el entorno de la programacion y del uso de LLMs para la automatizacion o agilizacion de los procesos en empresas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Sobre mí
+
+- 🎓 Actualmente cursando: **CFGS Desarrollo de Aplicaciones Web (DAW)**
+- 💼 Titulación previa: **Técnico en Sistemas Microinformáticos y Redes (SMR)**
+- 💻 Mis lenguajes preferidos: **Java** y **Python**
+- 📚 Aficiones: La **lectura** y la **programación** 
+---
+
+### 🛠️ Tecnologías y Herramientas
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+---
+
+### 📫 Contacto
+
+- LinkedIn: [Enlace a tu perfil]
+- Correo: samuel062708@gmail.com
