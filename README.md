@@ -28,5 +28,5 @@ Me apasiona el mundo de la informatica entrado en el entorno de la programacion 
 
 ### 📫 Contacto
 
-- LinkedIn: [Enlace a tu perfil]
+- LinkedIn: https://www.linkedin.com/in/samuel-ramirez-848787457/
 - Correo: samuel062708@gmail.com
